@@ -1,0 +1,26 @@
+node_modules/
+.next/
+.open-next/
+.wrangler/
+cloudflare-env.d.ts
+out/
+next-env.d.ts
+*.tsbuildinfo
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+storybook-static/
+*storybook.log
+.env*
+.dev.vars
+.DS_Store
+npm-debug.log*
+
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# npm run dev の Emulator のデータ（止めるときに書き出し、次の起動で読み込む）
+/.emulator-data/

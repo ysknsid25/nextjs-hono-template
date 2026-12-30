@@ -1,0 +1,5 @@
+# .dev.vars にコピーして使う（wrangler のローカル実行用。コミットしない）
+NEXTJS_ENV=development
+# npm run preview で Emulator を使うとき。本番には絶対に登録しない
+GCLOUD_PROJECT=demo-template-app
+FIREBASE_AUTH_EMULATOR_HOST=127.0.0.1:9099

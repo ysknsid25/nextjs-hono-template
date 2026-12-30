@@ -1,0 +1,2 @@
+# .dev.vars にコピーして使う（wrangler のローカル実行用。コミットしない）
+NEXTJS_ENV=development

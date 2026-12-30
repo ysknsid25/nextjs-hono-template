@@ -1,0 +1,18 @@
+# Firebase App Hosting の設定。App Hosting でつないだブランチに push するとデプロイされる
+
+runConfig:
+  # 使われていないときは0台にして、費用をかけない
+  minInstances: 0
+  # 大量のアクセスがあっても台数が増え続けず、費用が膨らまないようにする
+  maxInstances: 2
+  cpu: 1
+  memoryMiB: 512
+  concurrency: 80
+
+env:
+  # canonical などの絶対 URL と、CSRF の確認（Origin の一致）に使う。ビルドのときに埋め込まれる。公開する URL に必ず変える
+  - variable: NEXT_PUBLIC_SITE_URL
+    value: https://template-app.example.com
+    availability:
+      - BUILD
+      - RUNTIME

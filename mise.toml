@@ -1,0 +1,7 @@
+[tools]
+# npm を node より先に書く。後に書くと、Node に同梱の npm が使われる
+"npm:npm" = "12.2.3"
+node = "26.15.1"
+# Firebase Emulator に Java 21 以上が要る（ログインを作らない構成では、初期化で消す）
+java = "temurin-25.0.5.1+2.0.LTS"
+"npm:sfw" = "2.0.6"
